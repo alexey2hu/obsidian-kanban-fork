@@ -1,11 +1,11 @@
 {
-	"id": "obsidian-kanban",
-	"name": "Kanban",
+	"id": "alexey-kanban",
+	"name": "Kanban Алексея",
 	"version": "2.0.51",
 	"minAppVersion": "1.0.0",
-	"description": "Create markdown-backed Kanban boards in Obsidian.",
-	"author": "mgmeyers",
-	"authorUrl": "https://github.com/mgmeyers/obsidian-kanban",
-	"helpUrl": "https://publish.obsidian.md/kanban/Obsidian+Kanban+Plugin",
+	"description": "Kanban boards for Obsidian with Tasks due dates.",
+	"author": "Alexey Burakov",
+	"authorUrl": "https://github.com/alexey2hu",
+	"helpUrl": "https://github.com/alexey2hu/obsidian-kanban-fork",
 	"isDesktopOnly": false
 }
