@@ -198,17 +198,14 @@ export class SettingsManager {
 
     contentEl.createEl('h3', { text: heading });
 
-    if (local) {
-      contentEl.createEl('p', {
-        text: t('These settings will take precedence over the default Kanban board settings.'),
-      });
-    } else {
-      contentEl.createEl('p', {
-        text: t(
-          'Set the default Kanban board settings. Settings can be overridden on a board-by-board basis.'
-        ),
-      });
-    }
+    contentEl.createEl('p', {
+      cls: c('board-settings-intro'),
+      text: local
+        ? t('These settings will take precedence over the default Kanban board settings.')
+        : t(
+            'Set the default Kanban board settings. Settings can be overridden on a board-by-board basis.'
+          ),
+    });
 
     new Setting(contentEl)
       .setName(t('Display card checkbox'))
