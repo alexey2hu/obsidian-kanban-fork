@@ -2,7 +2,7 @@
 
 Форк [Obsidian Kanban](https://github.com/community-archive/obsidian-kanban) для досок с дедлайнами Tasks. Исходный плагин создал [mgmeyers](https://github.com/mgmeyers).
 
-ID плагина — `alexey-kanban`. При переходе с Kanban можно перенести прежний `data.json`. Доски продолжают использовать свойство `kanban-plugin`.
+ID плагина — `obsidian-kanban-fork`. При переходе с Kanban можно перенести прежний `data.json`. Доски продолжают использовать свойство `kanban-plugin`.
 
 
 **The Kanban plugin is looking for new maintainers.** Interested? [Read more here.](https://github.com/mgmeyers/obsidian-kanban/blob/main/MAINTAINERS.md)
