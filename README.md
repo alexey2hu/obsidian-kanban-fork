@@ -1,4 +1,4 @@
-# Kanban Алексея
+# Kanban Fork
 
 Форк [Obsidian Kanban](https://github.com/community-archive/obsidian-kanban) для досок с дедлайнами Tasks. Исходный плагин создал [mgmeyers](https://github.com/mgmeyers).
 
